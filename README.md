@@ -5,7 +5,7 @@
 # 0. Contributions
 
 We modified two things.
-1. We used complex features in predictor and using FiLM layer to integrate the outputs of encoder and predictor
+1. We used complex features in predictor and using FiLM layer to integrate the outputs of encoder and predictor.
 2. We used masked frequency modeling method to pretrain the encoder. 
 
 
